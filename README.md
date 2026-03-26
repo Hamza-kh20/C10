@@ -26,4 +26,5 @@ This project is a Git learning challenge - RESOLVED VERSION (merged from both br
 - Git basics
 - Branching strategies
 - Conflict resolution
-- Collaboration tools"
+- Collaboration tools""" 
+"### Feature A - User authentication system - Login/Logout functionality - Password reset" 
