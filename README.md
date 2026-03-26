@@ -27,4 +27,8 @@ This project is a Git learning challenge - RESOLVED VERSION (merged from both br
 - Branching strategies
 - Conflict resolution
 - Collaboration tools""" 
+<<<<<<< HEAD
 "### Feature A - User authentication system - Login/Logout functionality - Password reset" 
+=======
+"### Feature B - Payment gateway integration - Shopping cart - Order history" 
+>>>>>>> feature/b
