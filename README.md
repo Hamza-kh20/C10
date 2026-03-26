@@ -32,3 +32,6 @@ This project is a Git learning challenge - RESOLVED VERSION (merged from both br
 =======
 "### Feature B - Payment gateway integration - Shopping cart - Order history" 
 >>>>>>> feature/b
+"" 
+"## Work in Progress - Stash Demo - This is unfinished work that needs to be stashed." 
+"### Step 3 -This feature was developed with 3 commits but will be squashed." 
